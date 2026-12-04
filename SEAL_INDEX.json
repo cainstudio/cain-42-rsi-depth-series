@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.omega_publication_seals.subset.v1",
+ "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
+ "seals": {
+  "rsi-depth-k3-2026-12-01": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/rsi-depth-k3-2026-12-01/",
+   "decision_id": "fd_4b241e74b1e0433e94761b29",
+   "ip_flagged": 0,
+   "merkle_root": "7b2915b59d3437e76b19f24eab6952ffb9812018db9a4ad1ec455356d687285d",
+   "seal_label": "OMEGA-000001341",
+   "seal_number": 1341,
+   "sealed_at": "2026-12-01T01:13:15Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_k3_offline.py: exit 0 \u00b7 }"
+  },
+  "rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01": {
+   "seal_label": "OMEGA-000001578",
+   "seal_number": 1578,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "cbd0fdf6e2b8cda44f61ad8b48cc70c84a9e83b6f2601886a6d63bced55137e9",
+   "verifier": "verify_rsi_depth_2c_offline.py: exit 0 \u00b7 19/19 checks passed",
+   "ip_flagged": 0,
+   "decision_id": "fd_8b3c7d0a45ef4f08a64a03d9",
+   "sealed_at": "2026-12-01T17:17:09Z",
+   "bundle": "https://clawx.click/evidence/rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01/"
+  },
+  "rsi-depth-100-2026-12-01": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/rsi-depth-100-2026-12-01/",
+   "decision_id": "fd_98c8217ecc7e45b994529f73",
+   "ip_flagged": 0,
+   "merkle_root": "c0237d4b0e7a293a8cc37665f2d32b0ffa1569ec48b6e17a2211fe78434639c1",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000001336",
+   "seal_number": 1336,
+   "sealed_at": "2026-12-01T01:03:10Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_depth_offline.py: exit 0"
+  }
+ }
+}

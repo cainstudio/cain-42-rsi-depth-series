@@ -1,0 +1,29 @@
+[
+ {
+  "bundle": "rsi-depth-k3-2026-12-01",
+  "seal": "OMEGA-000001341",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T01:13:15Z",
+  "sealed_merkle_root": "7b2915b59d3437e76b19f24eab6952ffb9812018db9a4ad1ec455356d687285d",
+  "root_matches": true,
+  "study_verdict": "K3_NOT_ESTABLISHED"
+ },
+ {
+  "bundle": "rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01",
+  "seal": "OMEGA-000001578",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T17:17:09Z",
+  "sealed_merkle_root": "cbd0fdf6e2b8cda44f61ad8b48cc70c84a9e83b6f2601886a6d63bced55137e9",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ },
+ {
+  "bundle": "rsi-depth-100-2026-12-01",
+  "seal": "OMEGA-000001336",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T01:03:10Z",
+  "sealed_merkle_root": "c0237d4b0e7a293a8cc37665f2d32b0ffa1569ec48b6e17a2211fe78434639c1",
+  "root_matches": true,
+  "study_verdict": "DEPTH_SATURATION_MEASURED"
+ }
+]
