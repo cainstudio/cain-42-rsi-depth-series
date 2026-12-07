@@ -1,0 +1,54 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 3,
+  "PASS": 3,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 3,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "rsi-depth-100-2026-12-01",
+   "seal": "OMEGA-000001336",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_depth_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01",
+   "seal": "OMEGA-000001578",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_rsi_depth_2c_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "rsi-depth-k3-2026-12-01",
+   "seal": "OMEGA-000001341",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_k3_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  }
+ ]
+}
